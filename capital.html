@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Document</title>
+    <style>
+        *
+        {
+            margin:0px;
+            padding:0px;
+            position: relative;
+  
+        }
+        img
+        {
+            width:100%;
+            height:100vh;
+            position: absolute;
+        }
+        nav
+        {
+            width:70%;
+            height:100px;
+            margin-left:0%;
+            margin-top:-60px;
+            padding: 0px;
+        }
+        ol
+        {
+            margin-left:520px;
+            line-height:100px;
+        }
+        ol li
+        {
+            display:inline;
+        }
+        ol li a
+        {
+            padding:15px; 
+        }
+        a
+        {
+            text-decoration:None;
+            color:white;
+            font-size:15px;
+            font-family:Century Gothic;
+        }
+         .search
+        {
+            margin-left:1100px;
+            margin-top:64px;
+            color:white;
+            width:100px;
+        }
+         .T2
+        {
+           font-size:28px;
+            word-spacing:16px;
+            letter-spacing:5px;
+            margin-top:40px; 
+            font-family:Century Gothic;
+        }
+        .L2
+        {
+             margin-left:266px;
+            font-size:10px;
+            font-family:Century Gothic;
+        }
+         .f1
+        {
+            margin-left:1130px;
+            margin-top:-21px;
+            font-size:16px;
+            font-weight:bold;
+        }
+         .text
+        {
+            color:whitesmoke;
+            font-size:35px;
+            margin-left:100px;
+            margin-top:133px;
+            font-family:Century Gothic;
+        }
+        .image
+        {
+            width:100%;
+            height:100vh;
+            background-color:whitesmoke;
+            margin-top:520px;
+        }
+        .walk
+        {
+        font-size:35px;
+        font-family:Century Gothic;
+        margin-left:100px;
+        margin-top:150px;
+        color:black;
+        }
+        .text1
+        {
+        margin-top:200px;
+        margin-left:100px;
+        color:grey;
+        font-size:17px;
+        font-family:Century Gothic;
+        }
+        .know
+        {
+            width:140px;
+            height:50px;
+            margin-left:100px;
+            top:315px;
+            background-color:white;
+            border-radius:10px;
+            border:1px solid black;
+            position: absolute;
+        }
+        .know:hover 
+        {
+            background-color:black;
+            transition:all ease 0.4s;
+            .km
+            {
+                color:white;
+            }
+        }
+        .km
+        {
+            font-family:Century Gothic;
+            font-size:13px;
+            margin-top:16px;
+            margin-left:20px;
+            color:black;
+        }
+      
+        .image1
+        {
+        position:absolute;
+        border-radius:10px;
+        margin-top:80px;
+        margin-left:700px;
+        width:550px;
+        height:350px;
+        }
+        .brands
+        {
+            width:100%;
+            height:50vh;
+            margin-top:100px;
+            
+            
+        }
+        .text2
+        {
+            font-size:35px;
+            color:black;
+            position: absolute;
+        }
+        .line1
+        {
+            margin-left:520px;
+            margin-top:3px;
+            color:black;
+        }
+        .view
+        {
+            width:140px;
+            height:50px;
+            margin-left:1050px;
+            margin-top:-4px;
+            background-color:white;
+            border-radius:10px;
+            border:1px solid black;
+            position: absolute;
+        }
+        .store
+        {
+             font-family:Century Gothic;
+            font-size:13px;
+            margin-top:16px;
+            margin-left:35px;
+            color:black;
+        }
+          .view:hover 
+        {
+            background-color:black;
+            transition:all ease 0.4s;
+            .store
+            {
+                color:white;
+            }
+        }
+        .marquee
+        {
+            margin-top:-130px;
+        }
+        .max
+        {
+            background-image:url(max.png);
+            width:100px;
+            height:140px;
+            
+        }
+        .max1
+        {
+            width:200px;
+            height:80px;
+        }
+        .trends1
+        {
+            width:200px;
+            height:80px;
+            margin-left:250px;
+            margin-top:-5px;
+        }
+        .decathalon
+        {
+            width:200px;
+            height:80px;
+            margin-left:500px;
+        }
+        .blackberry
+        {
+            width:200px;
+            height:80px;
+            margin-left:750px;
+        }
+        .peter
+        {
+            width:200px;
+            height:80px;
+            margin-left:1000px;
+        }
+        .esbeda
+        {
+            width:200px;
+            height:120px;
+            margin-left:1250px;
+        }
+        .tanishq
+        {
+            width:200px;
+            height:80px;
+            margin-left:1500px;
+        }
+        .w
+        {
+            width:200px;
+            height:80px;
+            margin-left:1750px;
+        }
+        .meet
+        {
+            font-size:37px;
+            font-family:Century Gothic;
+            margin-top:60px;
+            margin-left:270px;
+            color:black;
+
+        }
+        .image3
+        {
+            margin-top:130px;
+        }
+        .image4
+        {
+            width:100%;
+            height:110vh;
+            position: absolute;
+        }
+         .rest
+        {
+            width:200px;
+            height:50px;
+            margin-left:1092px;
+            margin-top:590px;
+            opacity:0.6;
+            background-color:black;
+            border-radius:10px;
+            border:1px solid white;
+            position: absolute;
+        }
+        .rest1
+        {
+            font-family:Century Gothic;
+            font-size:15px;
+            margin-top:16px;
+            margin-left:35px;
+            color:white;
+        }
+          .rest:hover 
+        {
+            background-color:white;
+            transition:all ease 0.4s;
+            opacity:1;
+            .rest1
+            {
+                color:black;
+            }
+        }
+        .image5
+        {
+            position: absolute;
+            margin-top:600px;
+            margin-left:50px;
+        }
+        .north
+        {
+            border-radius:10px;
+            border:15px solid white;
+            margin-top:-35px;
+            width:150px;
+            height:50px;
+        }
+        .sale
+        {
+            width:100%;
+            height:0vh;
+        }
+        .sale1
+        {
+            width:100%;
+            height:60vh;
+            margin-top:730px;
+            position:absolute;
+        }
+        .exp
+        {
+            width:500px;
+            height:500px;
+            margin-top:1150px;
+            background-color:white;
+            position: absolute;
+        }
+        .exp1
+        {
+            color:black;
+            font-size:35px;
+            margin-left:100px;
+            margin-top:150px;
+            font-family:Century Gothic;
+        }
+        .exp2
+        {
+            color:grey;
+            font-size:15px;
+            margin-left:100px;
+            margin-top:150px;
+            font-family:Century Gothic;
+        }
+        .key
+        {
+            width:849px;
+            height:83vh;
+            
+            margin-top:1150px;
+            margin-left:502px;
+            position: absolute;
+        }
+        .image6
+        {
+            width:600px;
+            height:600px;
+        }
+        .image7
+        {
+            width: 400px;
+            height:400px;
+            border-radius:10px;
+            position: absolute;
+            cursor:pointer;
+        }
+        .image8
+        {
+            width:400px;
+            height:400px;
+            border-radius:10px;
+            margin-left:430px;
+            cursor:pointer;
+        }
+        .div1
+        {
+            width:398px;
+            height:50px;
+            margin-top:350px;
+            position: absolute;
+            background-color:black;
+            opacity:0.6;
+            border-bottom-left-radius:10px;
+            border-bottom-right-radius:10px;
+        }
+        .imagetext
+        {
+            color:whitesmoke;
+            margin-top:15px;
+            margin-left:20px;
+            position: absolute;
+            font-size:15px;
+            font-family:Century Gothic;
+        }
+        .div2
+        {
+            width:398px;
+            height:50px;
+            margin-top:350px;
+            margin-left:430px;
+            position: absolute;
+            background-color:black;
+            opacity:0.6;
+            border-bottom-left-radius:10px;
+            border-bottom-right-radius:10px;
+        }
+        .imagetext1
+        {
+            color:whitesmoke;
+            margin-top:15px;
+            margin-left:20px;
+            position: absolute;
+            font-size:15px;
+            font-family:Century Gothic;
+        }
+        .footer
+        {
+            width:100%;
+            height:70vh;
+            border:0px solid;
+            margin-top:1620px;
+            position:absolute;
+            background-color:rgb(14, 12, 12);
+        }
+        p{
+            color:white;
+            margin-left:100px;
+            position: absolute;
+        }
+         span
+        {
+            color:white;
+            font-size:18px;
+            margin-top:75px;
+            position: absolute;
+        }
+        .T1
+        {
+            font-size:30px;
+            word-spacing:20px;
+            letter-spacing:5px;
+            margin-top:40px;
+        }
+        .L1
+        {
+            margin-left:287px;
+            font-size:13px;
+        }
+        .time
+        {
+            margin-top:160px;
+            font-size:15px;
+        }
+        .insta
+        {
+            position: absolute;
+            margin-top:280px;
+            margin-left:100px;
+            font-size:20px;
+            color:white;
+        }
+        .location
+        {
+            position: absolute;
+            margin-top:280px;
+            margin-left:260px;
+            font-size:18px;
+            color:white;
+        }
+        .capital
+        {
+            margin-left:130px;
+            margin-top:280px;
+        }
+        .local
+        {
+            margin-left:280px;
+            margin-top:280px; 
+        }
+        .copy
+        {
+            margin-top:330px;
+        }
+         .s1
+        {
+            margin-top:40px;
+            margin-left:600px;
+        }
+        .s2
+        {
+            margin-top:-180px;
+            margin-left:840px;
+        }
+        .s3
+        {
+            margin-top:-110px;
+            margin-left:1090px;
+        }   
+    </style>
+</head>
+<body>
+   
+    <img src="HP-Banner-Desktop.jpg" alt="Error">
+    <p class="T2">THE CAPITAL</p>
+    <span class="L2">by LakeShore</span>
+    <a href="search.html"><i class="fa-solid fa-magnifying-glass search"></i><p class="f1">serach</p></a>
+    <nav>
+        <ol>
+            <li><a href="shop.html">shop</a></li>
+            <li class="dine2"><a href="dine.html">Dine</a></li>
+            <li><a href="Experience.html">Experiences</a></li>
+            <li><a href="Event.html">Events</a></li>
+            <li><a href="search.html">Services</a></li>
+        </ol>
+    </nav>
+    <span class="text">WALK INTO HAPPINESS</span>
+    <div class="image">
+    <span class="walk">WALK INTO HAPPINESS</span>
+    <span class="text1">Welcome to the ultimate stop for shopping, dining, and <br>
+    entertainment. We serve as a lively community center where <br>
+    memories are created and adventureus are shared. Explore <br>
+    what makesus exceptional.</span>
+    <a href="#"><div class="know"><span class="km">Know More ＞</span></div></a>
+        <img src="im.png" class="image1" alt="Error">
+    </div>
+    <div class="brands">
+        <p class="text2">DISCOVER THE BRANDS</p><p class="line1">_____________________________________________________________________</p>
+         <a href="#"><div class="view"><span class="store">View All ＞</span></div></a>
+    </div>
+    <div class="marquee">
+        <marquee behavior="scroll">
+        <div class="max"><img src="max.png" alt="Error" class="max1">
+        <img src="trends.png" alt="Error" class="trends1">
+        <img src="decathalon.png" alt="Error" class="decathalon">
+        <img src="blackberry.png" alt="Error" class="blackberry">
+        <img src="peter.png" alt="Error" class="peter">
+        <img src="esbeda.png" alt="Error" class="esbeda">        
+        <img src="tanishq.png" alt="Error" class="tanishq">
+        <img src="W.png" alt="Error" class="w"></div>
+        </marquee>
+    </div>
+    <div class="image2"><span class="meet">WHERE FLAVOR MEETS FUN: EXPLORE DINING</span></div>
+    <div class="image3"><img src="meet.png" alt="Error" class="image4">
+    <a href="#"><div class="rest"><span class="rest1">View All Resturant</span></div></a>
+    <div class="image5"><img src="north.jpg" alt="Error" class="north"></div>
+    </div>
+    <a href="#"><div class="sale"><img src="sale.png" alt="Error" class="sale1"></div></a>
+    <div class="Ex">
+        <div class="exp"><span class="exp1">EXPERIENCES</span><br><br><br><span class="exp2">Explore and Enjoy: Unforgettable Experiences</span></div>
+        <div class="key"><marquee><div class="image6"><img src="pvr.jpg" alt="Error" class="image7"><img src="timezone.png" alt="Error" class="image8">
+        <div class="div1"><span class="imagetext">PVR</span></div>
+        <div class="div2"><span class="imagetext1">TIMEZONE</span></div>
+    </marquee></div>
+    </div>
+    <footer>
+    <div class="footer"><p class="T1">THE CAPITAL</p>
+    <span class="L1">by LakeShore</span>
+    <p class="time">Mall timing: 11 AM - 90:30 PM <br><br>
+    Resturant timing: 11 AM - 11 PM<br><br>
+    Phone number: +9999999999</p>
+    <a href="#"><i class="fa-brands fa-instagram insta"></i><p class="capital">capitalmallvasai</p></a>
+    <a href="#"><i class="fa-solid fa-location-dot location"></i><p class="local">GetDirections</p></a>
+    <p class="copy">we do not advertise job opening or business opportunities. Needless to state that we disclaim all liability for
+       any loss that may be suffered by you as a result thereof.<br><br>
+       © copyright 2025 LakeShore | Capital Mall. All rights reserved.
+    </p>
+    <span class="s1">Shop</span><br><br>
+    <span class="s1">Dine</span><br><br>
+    <span class="s1">Experiences</span><br><br>
+    <span class="s1">Services</span><br><br>
+    <div class="s2">
+        <span>About us</span><br><br>
+        <span>Events</span><br><br>
+        <span>Floor Maps</span><br><br>
+        <span>Contact us</span>
+    </div>
+    <div class="s3">
+        <span>Privacy Policy</span><br><br>
+        <span>Terms & Conditions</span><br><br>
+        <span>Other Information</span>
+    </div>
+    </div>
+    </footer>  
+    <!--<i class="fa-brands fa-instagram"></i>
+    <i class="fa-solid fa-location-dot"></i>-->
+</body>
+</html>
+
+
